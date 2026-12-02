@@ -27,6 +27,7 @@ Get-FileHash .\TxBoost-Setup.exe
 - **Perfil por jogo**: lembra o plano de energia e se deve liberar RAM para cada jogo.
 - **Temperatura da placa de vídeo** (NVIDIA) na telemetria, com aviso acima de 85 °C.
 - **FPS do jogo** com o Modo Jogo ativo: média, 1% low e tempo de quadro, medidos pelo PresentMon da Intel (sem mexer no jogo).
+- **Procurar atualização**: um clique confere se há versão nova, mostra o que mudou e, com a sua confirmação, baixa, confere e instala sozinho.
 - **Aviso de versão nova** (opcional, desligado por padrão).
 - **Perto do relógio**: fechar a janela deixa o TxBoost na área de notificação, avisando quando um jogo abre e quando a bateria de um periférico fica fraca. Para encerrar, clique com o botão direito no ícone e escolha "Fechar o TxBoost".
 - **Limpeza**: um clique limpa arquivos temporários, cache de shaders e lixeira, só o que tiver algo, com o progresso num anel em volta da vassoura. Antes de apagar, mostra quanto vai liberar de cada parte.
