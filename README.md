@@ -1,14 +1,14 @@
-# TwixBoost
+# TxBoost
 
 Otimizador do Windows para jogos. Cada ajuste pede confirmação, guarda o valor original e pode ser desfeito com um clique. Tudo roda no seu PC: nada é enviado para a internet.
 
 ## Baixar
 
-**[Baixar o instalador do TwixBoost](https://github.com/divinadigital/twixboost/releases/latest/download/TwixBoost-Setup.exe)** (cerca de 31 MB)
+**[Baixar o instalador do TxBoost](https://github.com/divinadigital/txboost/releases/latest/download/TxBoost-Setup.exe)** (cerca de 31 MB)
 
-Funciona no Windows 10 e 11, 64 bits. Notas de cada versão em [Releases](https://github.com/divinadigital/twixboost/releases).
+Funciona no Windows 10 e 11, 64 bits. Notas de cada versão em [Releases](https://github.com/divinadigital/txboost/releases).
 
-O TwixBoost abre como administrador, porque ajusta configurações do sistema: o Windows pede o seu "Sim" sempre que ele abre. Na instalação, a opção "Abrir o TwixBoost quando o Windows iniciar" faz ele começar junto com o PC, já perto do relógio e sem pedir o "Sim". Só uma cópia fica aberta por vez; abrir de novo traz a janela que já está aberta.
+O TxBoost abre como administrador, porque ajusta configurações do sistema: o Windows pede o seu "Sim" sempre que ele abre. Na instalação, a opção "Abrir o TxBoost quando o Windows iniciar" faz ele começar junto com o PC, já perto do relógio e sem pedir o "Sim". Só uma cópia fica aberta por vez; abrir de novo traz a janela que já está aberta.
 
 ### Aviso "O Windows protegeu o computador"
 
@@ -17,13 +17,18 @@ O instalador não tem assinatura digital paga, então o Windows pode mostrar ess
 Para conferir se o arquivo é o original, rode no PowerShell, na pasta do download, e compare com o SHA-256 da página da versão:
 
 ```powershell
-Get-FileHash .\TwixBoost-Setup.exe
+Get-FileHash .\TxBoost-Setup.exe
 ```
 
 ## O que ele faz
 
-- **Modo Jogo**: com um clique, coloca o plano de energia em desempenho, fecha os programas da sua lista e dá prioridade alta ao jogo. "Sair do Modo Jogo" desfaz tudo. Quando um jogo abre, o TwixBoost identifica qual é e sugere ativar o Modo Jogo para ele.
-- **Perto do relógio**: fechar a janela deixa o TwixBoost na área de notificação, avisando quando um jogo abre e quando a bateria de um periférico fica fraca. Para encerrar, clique com o botão direito no ícone e escolha "Fechar o TwixBoost".
+- **Modo Jogo**: com um clique, coloca o plano de energia em desempenho, fecha os programas da sua lista e dá prioridade alta ao jogo. "Sair do Modo Jogo" desfaz tudo. Quando um jogo abre, o TxBoost identifica qual é e sugere ativar o Modo Jogo para ele.
+- **Sai do Modo Jogo sozinho** quando o jogo fecha e avisa perto do relógio.
+- **Perfil por jogo**: lembra o plano de energia e se deve liberar RAM para cada jogo.
+- **Temperatura da placa de vídeo** (NVIDIA) na telemetria, com aviso acima de 85 °C.
+- **FPS do jogo** com o Modo Jogo ativo: média, 1% low e tempo de quadro, medidos pelo PresentMon da Intel (sem mexer no jogo).
+- **Aviso de versão nova** (opcional, desligado por padrão).
+- **Perto do relógio**: fechar a janela deixa o TxBoost na área de notificação, avisando quando um jogo abre e quando a bateria de um periférico fica fraca. Para encerrar, clique com o botão direito no ícone e escolha "Fechar o TxBoost".
 - **Limpeza**: um clique limpa arquivos temporários, cache de shaders e lixeira, só o que tiver algo, com o progresso num anel em volta da vassoura. Antes de apagar, mostra quanto vai liberar de cada parte.
 - **Energia**: planos Alto desempenho e Ultimate Performance, com volta ao plano que você usava.
 - **Serviços**: desativa serviços de segundo plano da lista, cada um com restauração.
@@ -44,6 +49,6 @@ Antes da primeira otimização, ele tenta criar um ponto de restauração do Win
 
 ## Desinstalar
 
-Se quiser voltar o Windows ao que era, abra o TwixBoost e use **Desfazer tudo** antes. Depois remova em **Configurações > Aplicativos > Aplicativos instalados > TwixBoost**.
+Se quiser voltar o Windows ao que era, abra o TxBoost e use **Desfazer tudo** antes. Depois remova em **Configurações > Aplicativos > Aplicativos instalados > TxBoost**.
 
-Os valores originais e os logs ficam em `%LOCALAPPDATA%\TwixBoost`. Apague essa pasta se não for reinstalar.
+Os valores originais e os logs ficam em `%LOCALAPPDATA%\TxBoost`. Apague essa pasta se não for reinstalar.
